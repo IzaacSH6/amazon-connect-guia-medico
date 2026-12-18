@@ -2,7 +2,7 @@
 
 Atendimento omnichannel (Chat e Voz) de um guia médico fictício construído sobre a stack de contact center da AWS: Amazon Connect, Amazon Lex V2, AWS Lambda (Python), Amazon Polly Neural, Contact Lens, Amazon Q in Connect e Amazon S3.
 
-Todos os dados de beneficiários, médicos, CRMs, endereços e agendas presentes neste repositório são 100% simulados para fins de estudo e portfólio.
+Todos os dados de beneficiários, médicos, CRMs, endereços e agendas presentes neste repositório são fictícios.
 
 ## O problema que este projeto resolve
 
