@@ -12,6 +12,8 @@ Montei este projeto para resolver esse cenário com uma entrada única no Amazon
 
 ## Visão geral da arquitetura
 
+![Arquitetura do Guia Médico VidaPlena na AWS](docs/arquitetura-guia-medico.png)
+
 ```mermaid
 flowchart LR
     subgraph Entrada["01. Canais de entrada"]
