@@ -1,0 +1,516 @@
+{
+  "versao": "1.0",
+  "aviso": "Dados 100% simulados para fins educacionais - Case 1 Amazon Connect (Escola da Nuvem). Nenhum dado real.",
+  "especialistas": [
+    {
+      "id": "esp-001",
+      "nome": "Dra. Mariana Rios Fictícia",
+      "crm": "CRM-BA 00001",
+      "especialidade": "Cardiologia",
+      "especialidade_norm": "cardiologia",
+      "cidade": "Salvador",
+      "cidade_norm": "salvador",
+      "uf": "BA",
+      "endereco": "Av. Tancredo Neves, 1000, Torre Alpha, Sala 401, Caminho das Árvores",
+      "telefone": "(71) 90000-0001",
+      "disponibilidade": [
+        { "data": "2026-11-10", "horarios": ["08:30", "10:00", "14:00"] },
+        { "data": "2026-11-12", "horarios": ["09:00", "11:30", "15:30"] }
+      ],
+      "aceita_novos_pacientes": true
+    },
+    {
+      "id": "esp-002",
+      "nome": "Dr. Carlos Eduardo Fictício",
+      "crm": "CRM-BA 00002",
+      "especialidade": "Cardiologia",
+      "especialidade_norm": "cardiologia",
+      "cidade": "Salvador",
+      "cidade_norm": "salvador",
+      "uf": "BA",
+      "endereco": "Rua Miguel Calmon, 50, Sala 802, Comércio",
+      "telefone": "(71) 90000-0002",
+      "disponibilidade": [
+        { "data": "2026-11-11", "horarios": ["09:00", "10:30", "16:00"] },
+        { "data": "2026-11-13", "horarios": ["08:00", "11:00", "14:30"] }
+      ],
+      "aceita_novos_pacientes": true
+    },
+    {
+      "id": "esp-003",
+      "nome": "Dr. Roberto Silveira Fictício",
+      "crm": "CRM-BA 00003",
+      "especialidade": "Ortopedia",
+      "especialidade_norm": "ortopedia",
+      "cidade": "Salvador",
+      "cidade_norm": "salvador",
+      "uf": "BA",
+      "endereco": "Av. Anita Garibaldi, 1500, Bloco B, Ondina",
+      "telefone": "(71) 90000-0003",
+      "disponibilidade": [
+        { "data": "2026-11-10", "horarios": ["10:00", "11:30", "15:00"] },
+        { "data": "2026-11-17", "horarios": ["08:30", "14:00", "16:30"] }
+      ],
+      "aceita_novos_pacientes": true
+    },
+    {
+      "id": "esp-004",
+      "nome": "Dra. Beatriz Mendes Fictícia",
+      "crm": "CRM-BA 00004",
+      "especialidade": "Dermatologia",
+      "especialidade_norm": "dermatologia",
+      "cidade": "Salvador",
+      "cidade_norm": "salvador",
+      "uf": "BA",
+      "endereco": "Rua da Paciência, 300, Rio Vermelho",
+      "telefone": "(71) 90000-0004",
+      "disponibilidade": [
+        { "data": "2026-11-11", "horarios": ["13:30", "15:00", "16:30"] },
+        { "data": "2026-11-18", "horarios": ["09:00", "10:30"] }
+      ],
+      "aceita_novos_pacientes": true
+    },
+    {
+      "id": "esp-005",
+      "nome": "Dra. Patrícia Lima Fictícia",
+      "crm": "CRM-BA 00005",
+      "especialidade": "Pediatria",
+      "especialidade_norm": "pediatria",
+      "cidade": "Salvador",
+      "cidade_norm": "salvador",
+      "uf": "BA",
+      "endereco": "Av. Manoel Dias da Silva, 850, Pituba",
+      "telefone": "(71) 90000-0005",
+      "disponibilidade": [
+        { "data": "2026-11-12", "horarios": ["08:00", "09:30", "11:00"] },
+        { "data": "2026-11-19", "horarios": ["14:00", "15:30"] }
+      ],
+      "aceita_novos_pacientes": true
+    },
+    {
+      "id": "esp-006",
+      "nome": "Dra. Fernanda Castro Fictícia",
+      "crm": "CRM-BA 00006",
+      "especialidade": "Ginecologia",
+      "especialidade_norm": "ginecologia",
+      "cidade": "Salvador",
+      "cidade_norm": "salvador",
+      "uf": "BA",
+      "endereco": "Av. Professor Magalhães Neto, 1400, Sala 601, Pituba",
+      "telefone": "(71) 90000-0006",
+      "disponibilidade": [
+        { "data": "2026-11-13", "horarios": ["09:30", "11:00", "14:00"] },
+        { "data": "2026-11-20", "horarios": ["10:00", "15:00"] }
+      ],
+      "aceita_novos_pacientes": true
+    },
+    {
+      "id": "esp-007",
+      "nome": "Dr. Fernando Neves Fictício",
+      "crm": "CRM-BA 00007",
+      "especialidade": "Clínica Geral",
+      "especialidade_norm": "clinica geral",
+      "cidade": "Salvador",
+      "cidade_norm": "salvador",
+      "uf": "BA",
+      "endereco": "Rua Barão de Jeremoabo, 120, Ondina",
+      "telefone": "(71) 90000-0007",
+      "disponibilidade": [
+        { "data": "2026-11-10", "horarios": ["08:00", "09:00", "10:00", "14:00"] },
+        { "data": "2026-11-11", "horarios": ["08:00", "11:00", "15:00"] }
+      ],
+      "aceita_novos_pacientes": true
+    },
+    {
+      "id": "esp-008",
+      "nome": "Dr. Lucas Andrade Fictício",
+      "crm": "CRM-BA 00008",
+      "especialidade": "Cardiologia",
+      "especialidade_norm": "cardiologia",
+      "cidade": "Lauro de Freitas",
+      "cidade_norm": "lauro de freitas",
+      "uf": "BA",
+      "endereco": "Estrada do Coco, km 4,5, Sala 204, Vilas do Atlântico",
+      "telefone": "(71) 90000-0008",
+      "disponibilidade": [
+        { "data": "2026-11-11", "horarios": ["09:00", "10:30", "14:30"] },
+        { "data": "2026-11-18", "horarios": ["11:00", "15:00"] }
+      ],
+      "aceita_novos_pacientes": true
+    },
+    {
+      "id": "esp-009",
+      "nome": "Dr. Marcos Vinicius Fictício",
+      "crm": "CRM-BA 00009",
+      "especialidade": "Ortopedia",
+      "especialidade_norm": "ortopedia",
+      "cidade": "Lauro de Freitas",
+      "cidade_norm": "lauro de freitas",
+      "uf": "BA",
+      "endereco": "Av. Santos Dumont, 1800, Centro",
+      "telefone": "(71) 90000-0009",
+      "disponibilidade": [
+        { "data": "2026-11-12", "horarios": ["08:30", "10:00", "13:30"] },
+        { "data": "2026-11-19", "horarios": ["09:00", "14:00"] }
+      ],
+      "aceita_novos_pacientes": true
+    },
+    {
+      "id": "esp-010",
+      "nome": "Dra. Camila Ramos Fictícia",
+      "crm": "CRM-BA 00010",
+      "especialidade": "Pediatria",
+      "especialidade_norm": "pediatria",
+      "cidade": "Lauro de Freitas",
+      "cidade_norm": "lauro de freitas",
+      "uf": "BA",
+      "endereco": "Rua Praia de Copacabana, 45, Vilas do Atlântico",
+      "telefone": "(71) 90000-0010",
+      "disponibilidade": [
+        { "data": "2026-11-10", "horarios": ["14:00", "15:30", "17:00"] },
+        { "data": "2026-11-17", "horarios": ["09:30", "11:00"] }
+      ],
+      "aceita_novos_pacientes": true
+    },
+    {
+      "id": "esp-011",
+      "nome": "Dr. Henrique Alves Fictício",
+      "crm": "CRM-BA 00011",
+      "especialidade": "Clínica Geral",
+      "especialidade_norm": "clinica geral",
+      "cidade": "Lauro de Freitas",
+      "cidade_norm": "lauro de freitas",
+      "uf": "BA",
+      "endereco": "Av. Brigadeiro Alberto Costa Matos, 200, Arangüez",
+      "telefone": "(71) 90000-0011",
+      "disponibilidade": [
+        { "data": "2026-11-13", "horarios": ["08:00", "10:00", "14:00"] },
+        { "data": "2026-11-20", "horarios": ["09:00", "11:00"] }
+      ],
+      "aceita_novos_pacientes": true
+    },
+    {
+      "id": "esp-012",
+      "nome": "Dr. Antonio Fagundes Fictício",
+      "crm": "CRM-BA 00012",
+      "especialidade": "Cardiologia",
+      "especialidade_norm": "cardiologia",
+      "cidade": "Feira de Santana",
+      "cidade_norm": "feira de santana",
+      "uf": "BA",
+      "endereco": "Av. Getúlio Vargas, 2100, Sala 503, Centro",
+      "telefone": "(75) 90000-0012",
+      "disponibilidade": [
+        { "data": "2026-11-11", "horarios": ["08:30", "10:30", "14:00"] },
+        { "data": "2026-11-18", "horarios": ["09:00", "15:00"] }
+      ],
+      "aceita_novos_pacientes": true
+    },
+    {
+      "id": "esp-013",
+      "nome": "Dra. Juliana Prado Fictícia",
+      "crm": "CRM-BA 00013",
+      "especialidade": "Ortopedia",
+      "especialidade_norm": "ortopedia",
+      "cidade": "Feira de Santana",
+      "cidade_norm": "feira de santana",
+      "uf": "BA",
+      "endereco": "Av. Maria Quitéria, 1350, Kalilândia",
+      "telefone": "(75) 90000-0013",
+      "disponibilidade": [
+        { "data": "2026-11-12", "horarios": ["10:00", "11:30", "16:00"] },
+        { "data": "2026-11-19", "horarios": ["08:30", "14:00"] }
+      ],
+      "aceita_novos_pacientes": true
+    },
+    {
+      "id": "esp-014",
+      "nome": "Dra. Larissa Toledo Fictícia",
+      "crm": "CRM-BA 00014",
+      "especialidade": "Dermatologia",
+      "especialidade_norm": "dermatologia",
+      "cidade": "Feira de Santana",
+      "cidade_norm": "feira de santana",
+      "uf": "BA",
+      "endereco": "Rua Barão do Rio Branco, 820, Centro",
+      "telefone": "(75) 90000-0014",
+      "disponibilidade": [
+        { "data": "2026-11-10", "horarios": ["14:00", "15:30"] },
+        { "data": "2026-11-17", "horarios": ["09:00", "10:30"] }
+      ],
+      "aceita_novos_pacientes": true
+    },
+    {
+      "id": "esp-015",
+      "nome": "Dr. Rodrigo Dantas Fictício",
+      "crm": "CRM-BA 00015",
+      "especialidade": "Clínica Geral",
+      "especialidade_norm": "clinica geral",
+      "cidade": "Feira de Santana",
+      "cidade_norm": "feira de santana",
+      "uf": "BA",
+      "endereco": "Av. Senhor dos Passos, 990, Centro",
+      "telefone": "(75) 90000-0015",
+      "disponibilidade": [
+        { "data": "2026-11-13", "horarios": ["08:00", "09:30", "11:00", "14:00"] },
+        { "data": "2026-11-20", "horarios": ["08:30", "10:00"] }
+      ],
+      "aceita_novos_pacientes": true
+    },
+    {
+      "id": "esp-016",
+      "nome": "Dr. Alexandre Guimarães Fictício",
+      "crm": "CRM-SP 00016",
+      "especialidade": "Cardiologia",
+      "especialidade_norm": "cardiologia",
+      "cidade": "São Paulo",
+      "cidade_norm": "sao paulo",
+      "uf": "SP",
+      "endereco": "Av. Paulista, 1842, 7º andar, Bela Vista",
+      "telefone": "(11) 90000-0016",
+      "disponibilidade": [
+        { "data": "2026-11-10", "horarios": ["09:00", "10:30", "14:00", "16:00"] },
+        { "data": "2026-11-12", "horarios": ["08:30", "11:00", "15:00"] }
+      ],
+      "aceita_novos_pacientes": true
+    },
+    {
+      "id": "esp-017",
+      "nome": "Dra. Renata Vasconcelos Fictícia",
+      "crm": "CRM-SP 00017",
+      "especialidade": "Cardiologia",
+      "especialidade_norm": "cardiologia",
+      "cidade": "São Paulo",
+      "cidade_norm": "sao paulo",
+      "uf": "SP",
+      "endereco": "Rua Domingos de Morais, 2187, Sala 112, Vila Mariana",
+      "telefone": "(11) 90000-0017",
+      "disponibilidade": [
+        { "data": "2026-11-11", "horarios": ["10:00", "11:30", "14:30"] },
+        { "data": "2026-11-13", "horarios": ["09:00", "13:30", "16:30"] }
+      ],
+      "aceita_novos_pacientes": true
+    },
+    {
+      "id": "esp-018",
+      "nome": "Dr. Guilherme Siqueira Fictício",
+      "crm": "CRM-SP 00018",
+      "especialidade": "Ortopedia",
+      "especialidade_norm": "ortopedia",
+      "cidade": "São Paulo",
+      "cidade_norm": "sao paulo",
+      "uf": "SP",
+      "endereco": "Rua Vergueiro, 3185, Sala 405, Paraíso",
+      "telefone": "(11) 90000-0018",
+      "disponibilidade": [
+        { "data": "2026-11-10", "horarios": ["08:00", "10:00", "15:00"] },
+        { "data": "2026-11-16", "horarios": ["09:30", "11:00", "14:00"] }
+      ],
+      "aceita_novos_pacientes": true
+    },
+    {
+      "id": "esp-019",
+      "nome": "Dra. Helena Martins Fictícia",
+      "crm": "CRM-SP 00019",
+      "especialidade": "Dermatologia",
+      "especialidade_norm": "dermatologia",
+      "cidade": "São Paulo",
+      "cidade_norm": "sao paulo",
+      "uf": "SP",
+      "endereco": "Rua Oscar Freire, 900, Jardins",
+      "telefone": "(11) 90000-0019",
+      "disponibilidade": [
+        { "data": "2026-11-12", "horarios": ["11:00", "14:00", "16:00"] },
+        { "data": "2026-11-17", "horarios": ["09:00", "10:30"] }
+      ],
+      "aceita_novos_pacientes": true
+    },
+    {
+      "id": "esp-020",
+      "nome": "Dr. Bruno Fontana Fictício",
+      "crm": "CRM-SP 00020",
+      "especialidade": "Pediatria",
+      "especialidade_norm": "pediatria",
+      "cidade": "São Paulo",
+      "cidade_norm": "sao paulo",
+      "uf": "SP",
+      "endereco": "Av. Brigadeiro Luís Antônio, 4200, Jardim Paulista",
+      "telefone": "(11) 90000-0020",
+      "disponibilidade": [
+        { "data": "2026-11-11", "horarios": ["08:30", "10:00", "13:30"] },
+        { "data": "2026-11-18", "horarios": ["09:00", "15:00"] }
+      ],
+      "aceita_novos_pacientes": true
+    },
+    {
+      "id": "esp-021",
+      "nome": "Dra. Cristina Nogueira Fictícia",
+      "crm": "CRM-SP 00021",
+      "especialidade": "Ginecologia",
+      "especialidade_norm": "ginecologia",
+      "cidade": "São Paulo",
+      "cidade_norm": "sao paulo",
+      "uf": "SP",
+      "endereco": "Rua Pamplona, 1450, Sala 81, Jardim Paulista",
+      "telefone": "(11) 90000-0021",
+      "disponibilidade": [
+        { "data": "2026-11-13", "horarios": ["09:00", "10:30", "14:00"] },
+        { "data": "2026-11-19", "horarios": ["11:00", "16:00"] }
+      ],
+      "aceita_novos_pacientes": true
+    },
+    {
+      "id": "esp-022",
+      "nome": "Dr. Thiago Barreto Fictício",
+      "crm": "CRM-SP 00022",
+      "especialidade": "Oftalmologia",
+      "especialidade_norm": "oftalmologia",
+      "cidade": "São Paulo",
+      "cidade_norm": "sao paulo",
+      "uf": "SP",
+      "endereco": "Av. Ibirapuera, 2907, Conjunto 502, Moema",
+      "telefone": "(11) 90000-0022",
+      "disponibilidade": [
+        { "data": "2026-11-10", "horarios": ["08:30", "10:00", "15:00"] },
+        { "data": "2026-11-17", "horarios": ["13:30", "15:30"] }
+      ],
+      "aceita_novos_pacientes": true
+    },
+    {
+      "id": "esp-023",
+      "nome": "Dra. Vanessa Figueira Fictícia",
+      "crm": "CRM-SP 00023",
+      "especialidade": "Clínica Geral",
+      "especialidade_norm": "clinica geral",
+      "cidade": "São Paulo",
+      "cidade_norm": "sao paulo",
+      "uf": "SP",
+      "endereco": "Rua Voluntários da Pátria, 1540, Santana",
+      "telefone": "(11) 90000-0023",
+      "disponibilidade": [
+        { "data": "2026-11-10", "horarios": ["08:00", "09:30", "11:00", "14:00"] },
+        { "data": "2026-11-12", "horarios": ["08:30", "10:30", "15:00"] }
+      ],
+      "aceita_novos_pacientes": true
+    },
+    {
+      "id": "esp-024",
+      "nome": "Dr. Fábio Meirelles Fictício",
+      "crm": "CRM-SP 00024",
+      "especialidade": "Cardiologia",
+      "especialidade_norm": "cardiologia",
+      "cidade": "Osasco",
+      "cidade_norm": "osasco",
+      "uf": "SP",
+      "endereco": "Av. dos Autonomistas, 2500, Sala 310, Vila Yara",
+      "telefone": "(11) 90000-0024",
+      "disponibilidade": [
+        { "data": "2026-11-11", "horarios": ["09:00", "10:30", "14:00"] },
+        { "data": "2026-11-18", "horarios": ["08:30", "11:00"] }
+      ],
+      "aceita_novos_pacientes": true
+    },
+    {
+      "id": "esp-025",
+      "nome": "Dra. Tatiana Bueno Fictícia",
+      "crm": "CRM-SP 00025",
+      "especialidade": "Ortopedia",
+      "especialidade_norm": "ortopedia",
+      "cidade": "Osasco",
+      "cidade_norm": "osasco",
+      "uf": "SP",
+      "endereco": "Rua Antônio Agu, 780, Centro",
+      "telefone": "(11) 90000-0025",
+      "disponibilidade": [
+        { "data": "2026-11-12", "horarios": ["08:00", "10:00", "15:30"] },
+        { "data": "2026-11-19", "horarios": ["13:00", "16:00"] }
+      ],
+      "aceita_novos_pacientes": true
+    },
+    {
+      "id": "esp-026",
+      "nome": "Dra. Gabriela Souza Fictícia",
+      "crm": "CRM-SP 00026",
+      "especialidade": "Pediatria",
+      "especialidade_norm": "pediatria",
+      "cidade": "Osasco",
+      "cidade_norm": "osasco",
+      "uf": "SP",
+      "endereco": "Av. Dionísia Alves Barreto, 420, Bela Vista",
+      "telefone": "(11) 90000-0026",
+      "disponibilidade": [
+        { "data": "2026-11-10", "horarios": ["13:30", "15:00"] },
+        { "data": "2026-11-17", "horarios": ["09:00", "10:30"] }
+      ],
+      "aceita_novos_pacientes": true
+    },
+    {
+      "id": "esp-027",
+      "nome": "Dr. Rodrigo Peixoto Fictício",
+      "crm": "CRM-SP 00027",
+      "especialidade": "Clínica Geral",
+      "especialidade_norm": "clinica geral",
+      "cidade": "Osasco",
+      "cidade_norm": "osasco",
+      "uf": "SP",
+      "endereco": "Rua Primitiva Vianco, 350, Centro",
+      "telefone": "(11) 90000-0027",
+      "disponibilidade": [
+        { "data": "2026-11-13", "horarios": ["08:30", "10:00", "14:00"] },
+        { "data": "2026-11-20", "horarios": ["09:00", "11:30"] }
+      ],
+      "aceita_novos_pacientes": true
+    },
+    {
+      "id": "esp-028",
+      "nome": "Dr. Marcelo Fagundes Fictício",
+      "crm": "CRM-SP 00028",
+      "especialidade": "Cardiologia",
+      "especialidade_norm": "cardiologia",
+      "cidade": "Carapicuíba",
+      "cidade_norm": "carapicuiba",
+      "uf": "SP",
+      "endereco": "Av. Inocêncio Seráfico, 1200, Centro",
+      "telefone": "(11) 90000-0028",
+      "disponibilidade": [
+        { "data": "2026-11-11", "horarios": ["09:00", "11:00", "15:00"] },
+        { "data": "2026-11-18", "horarios": ["10:00", "14:00"] }
+      ],
+      "aceita_novos_pacientes": true
+    },
+    {
+      "id": "esp-029",
+      "nome": "Dr. Samuel Moura Fictício",
+      "crm": "CRM-SP 00029",
+      "especialidade": "Ortopedia",
+      "especialidade_norm": "ortopedia",
+      "cidade": "Carapicuíba",
+      "cidade_norm": "carapicuiba",
+      "uf": "SP",
+      "endereco": "Estrada Ernestina Vieira, 300, Vila Dirce",
+      "telefone": "(11) 90000-0029",
+      "disponibilidade": [
+        { "data": "2026-11-12", "horarios": ["08:30", "10:30", "14:30"] },
+        { "data": "2026-11-19", "horarios": ["09:30", "13:30"] }
+      ],
+      "aceita_novos_pacientes": true
+    },
+    {
+      "id": "esp-030",
+      "nome": "Dra. Aline Ferraz Fictícia",
+      "crm": "CRM-SP 00030",
+      "especialidade": "Clínica Geral",
+      "especialidade_norm": "clinica geral",
+      "cidade": "Carapicuíba",
+      "cidade_norm": "carapicuiba",
+      "uf": "SP",
+      "endereco": "Av. Celeste, 410, Centro",
+      "telefone": "(11) 90000-0030",
+      "disponibilidade": [
+        { "data": "2026-11-10", "horarios": ["08:00", "09:30", "11:00"] },
+        { "data": "2026-11-17", "horarios": ["13:00", "14:30", "16:00"] }
+      ],
+      "aceita_novos_pacientes": true
+    }
+  ]
+}

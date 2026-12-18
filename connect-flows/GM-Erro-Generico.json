@@ -1,0 +1,158 @@
+{
+  "Version": "2019-10-30",
+  "StartAction": "5a766a93-5341-4917-9e3a-2f9530311341",
+  "Metadata": {
+    "entryPointPosition": {
+      "x": 20,
+      "y": 100
+    },
+    "ActionMetadata": {
+      "5a766a93-5341-4917-9e3a-2f9530311341": {
+        "position": {
+          "x": 158.4,
+          "y": -37.6
+        }
+      },
+      "DisconnectSafe": {
+        "position": {
+          "x": 720,
+          "y": 80
+        }
+      },
+      "SetErrorAttribute": {
+        "position": {
+          "x": 226.4,
+          "y": 224.8
+        },
+        "dynamicParams": []
+      },
+      "PlayFriendlyErrorMessage": {
+        "position": {
+          "x": 449.6,
+          "y": 80
+        }
+      },
+      "SetVoiceCamilaPtBr": {
+        "position": {
+          "x": 180,
+          "y": 240
+        },
+        "children": [
+          "ac31de5c-fcdc-4c7a-b04e-0b6c3591a56e"
+        ],
+        "parameters": {
+          "TextToSpeechVoice": {
+            "languageCode": "pt-BR"
+          }
+        },
+        "overrideConsoleVoice": true,
+        "fragments": {
+          "SetContactData": "ac31de5c-fcdc-4c7a-b04e-0b6c3591a56e"
+        },
+        "overrideLanguageAttribute": true
+      },
+      "ac31de5c-fcdc-4c7a-b04e-0b6c3591a56e": {
+        "position": {
+          "x": 180,
+          "y": 240
+        },
+        "dynamicParams": []
+      }
+    },
+    "Annotations": [],
+    "name": "GM-Erro-Generico",
+    "description": "",
+    "type": "contactFlow",
+    "status": "PUBLISHED",
+    "hash": {}
+  },
+  "Actions": [
+    {
+      "Parameters": {
+        "FlowLoggingBehavior": "Enabled"
+      },
+      "Identifier": "5a766a93-5341-4917-9e3a-2f9530311341",
+      "Type": "UpdateFlowLoggingBehavior",
+      "Transitions": {
+        "NextAction": "SetVoiceCamilaPtBr"
+      }
+    },
+    {
+      "Parameters": {
+        "TextToSpeechVoice": "Camila",
+        "TextToSpeechEngine": "Neural",
+        "TextToSpeechStyle": "None"
+      },
+      "Identifier": "SetVoiceCamilaPtBr",
+      "Type": "UpdateContactTextToSpeechVoice",
+      "Transitions": {
+        "NextAction": "ac31de5c-fcdc-4c7a-b04e-0b6c3591a56e",
+        "Errors": [
+          {
+            "NextAction": "SetErrorAttribute",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "LanguageCode": "pt-BR"
+      },
+      "Identifier": "ac31de5c-fcdc-4c7a-b04e-0b6c3591a56e",
+      "Type": "UpdateContactData",
+      "Transitions": {
+        "NextAction": "SetErrorAttribute",
+        "Errors": [
+          {
+            "NextAction": "SetErrorAttribute",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {},
+      "Identifier": "DisconnectSafe",
+      "Type": "DisconnectParticipant",
+      "Transitions": {}
+    },
+    {
+      "Parameters": {
+        "Attributes": {
+          "gm_motivo_transbordo": "erro_tecnico",
+          "gm_resumo": "Contingencia acionada via GM-Erro-Generico"
+        },
+        "TargetContact": "Current"
+      },
+      "Identifier": "SetErrorAttribute",
+      "Type": "UpdateContactAttributes",
+      "Transitions": {
+        "NextAction": "PlayFriendlyErrorMessage",
+        "Errors": [
+          {
+            "NextAction": "PlayFriendlyErrorMessage",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "Text": "Tivemos uma instabilidade momentânea no sistema. Por favor, tente novamente em alguns instantes."
+      },
+      "Identifier": "PlayFriendlyErrorMessage",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "DisconnectSafe",
+        "Errors": [
+          {
+            "NextAction": "DisconnectSafe",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    }
+  ]
+}

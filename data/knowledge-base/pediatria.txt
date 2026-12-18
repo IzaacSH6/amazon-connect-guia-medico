@@ -1,0 +1,20 @@
+# Base de Conhecimento Guia Médico - Pediatria
+
+Este documento reúne os especialistas credenciados em Pediatria da rede de saúde simulada.
+Informações para consulta rápida e suporte ao atendimento (Amazon Q in Connect):
+
+## Pediatria em Lauro de Freitas (BA)
+- Dra. Camila Ramos Fictícia (CRM-BA 00010): localizado no endereço Rua Praia de Copacabana, 45, Vilas do Atlântico, cidade de Lauro de Freitas-BA, telefone de contato (71) 90000-0010. Horários disponíveis para agendamento: 2026-11-10 às 14:00, 15:30, 17:00; 2026-11-17 às 09:30, 11:00.
+
+## Pediatria em Osasco (SP)
+- Dra. Gabriela Souza Fictícia (CRM-SP 00026): localizado no endereço Av. Dionísia Alves Barreto, 420, Bela Vista, cidade de Osasco-SP, telefone de contato (11) 90000-0026. Horários disponíveis para agendamento: 2026-11-10 às 13:30, 15:00; 2026-11-17 às 09:00, 10:30.
+
+## Pediatria em Salvador (BA)
+- Dra. Patrícia Lima Fictícia (CRM-BA 00005): localizado no endereço Av. Manoel Dias da Silva, 850, Pituba, cidade de Salvador-BA, telefone de contato (71) 90000-0005. Horários disponíveis para agendamento: 2026-11-12 às 08:00, 09:30, 11:00; 2026-11-19 às 14:00, 15:30.
+
+## Pediatria em São Paulo (SP)
+- Dr. Bruno Fontana Fictício (CRM-SP 00020): localizado no endereço Av. Brigadeiro Luís Antônio, 4200, Jardim Paulista, cidade de São Paulo-SP, telefone de contato (11) 90000-0020. Horários disponíveis para agendamento: 2026-11-11 às 08:30, 10:00, 13:30; 2026-11-18 às 09:00, 15:00.
+
+### Instruções para o Atendente / Bot:
+- Se o beneficiário solicitar consulta em Pediatria para uma cidade não listada acima, oriente que a operadora oferece atendimento por telemedicina ou transborde para a fila de atendimento humano N1.
+- Lembre o beneficiário idoso de anotar o dia, horário e endereço com calma.

@@ -1,0 +1,320 @@
+{
+  "Version": "2019-10-30",
+  "StartAction": "7edeb831-6775-41de-8e40-edb3078a647f",
+  "Metadata": {
+    "entryPointPosition": {
+      "x": 20,
+      "y": 100
+    },
+    "ActionMetadata": {
+      "InformTransferWithContext": {
+        "position": {
+          "x": 940,
+          "y": 20
+        }
+      },
+      "TransferToQueueN1": {
+        "position": {
+          "x": 1200,
+          "y": 20
+        }
+      },
+      "OutOfHoursMessage": {
+        "position": {
+          "x": 940,
+          "y": 220
+        }
+      },
+      "QueueFullMessage": {
+        "position": {
+          "x": 1449.6,
+          "y": 20
+        }
+      },
+      "DisconnectOut": {
+        "position": {
+          "x": 1700,
+          "y": 180
+        }
+      },
+      "CheckHoursOfOperation": {
+        "position": {
+          "x": 680,
+          "y": 80
+        }
+      },
+      "FriendlyQueueError": {
+        "position": {
+          "x": 1200,
+          "y": 320
+        }
+      },
+      "SetWorkingQueueN1": {
+        "position": {
+          "x": 429.6,
+          "y": 80
+        },
+        "parameters": {
+          "QueueId": {
+            "displayName": "Fila-N1-GuiaMedico"
+          }
+        },
+        "queue": {
+          "text": "Fila-N1-GuiaMedico"
+        }
+      },
+      "EnsureContextAttributesSaved": {
+        "position": {
+          "x": 311.2,
+          "y": 324.8
+        },
+        "dynamicParams": []
+      },
+      "7edeb831-6775-41de-8e40-edb3078a647f": {
+        "position": {
+          "x": 172,
+          "y": 99.2
+        }
+      },
+      "SetVoiceCamilaPtBr": {
+        "position": {
+          "x": 180,
+          "y": 240
+        },
+        "children": [
+          "b08d79fd-b359-4131-a36e-6e07b516ed8b"
+        ],
+        "parameters": {
+          "TextToSpeechVoice": {
+            "languageCode": "pt-BR"
+          }
+        },
+        "overrideConsoleVoice": true,
+        "fragments": {
+          "SetContactData": "b08d79fd-b359-4131-a36e-6e07b516ed8b"
+        },
+        "overrideLanguageAttribute": true
+      },
+      "b08d79fd-b359-4131-a36e-6e07b516ed8b": {
+        "position": {
+          "x": 180,
+          "y": 240
+        },
+        "dynamicParams": []
+      }
+    },
+    "Annotations": [],
+    "name": "GM-Transbordo-N1",
+    "description": "",
+    "type": "contactFlow",
+    "status": "PUBLISHED",
+    "hash": {}
+  },
+  "Actions": [
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "Text": "Aguarde um instante, estou conectando você com um atendente."
+      },
+      "Identifier": "InformTransferWithContext",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "TransferToQueueN1",
+        "Errors": [
+          {
+            "NextAction": "TransferToQueueN1",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {},
+      "Identifier": "TransferToQueueN1",
+      "Type": "TransferContactToQueue",
+      "Transitions": {
+        "NextAction": "FriendlyQueueError",
+        "Errors": [
+          {
+            "NextAction": "QueueFullMessage",
+            "ErrorType": "QueueAtCapacity"
+          },
+          {
+            "NextAction": "FriendlyQueueError",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "Text": "Nosso atendimento humano está fora do horário de expediente no momento. O agendamento automático continua disponível 24 horas por aqui."
+      },
+      "Identifier": "OutOfHoursMessage",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "DisconnectOut",
+        "Errors": [
+          {
+            "NextAction": "DisconnectOut",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "Text": "Todos os atendentes estão ocupados no momento. Tente novamente em alguns instantes."
+      },
+      "Identifier": "QueueFullMessage",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "DisconnectOut",
+        "Errors": [
+          {
+            "NextAction": "DisconnectOut",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {},
+      "Identifier": "DisconnectOut",
+      "Type": "DisconnectParticipant",
+      "Transitions": {}
+    },
+    {
+      "Parameters": {},
+      "Identifier": "CheckHoursOfOperation",
+      "Type": "CheckHoursOfOperation",
+      "Transitions": {
+        "NextAction": "InformTransferWithContext",
+        "Conditions": [
+          {
+            "NextAction": "InformTransferWithContext",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "True"
+              ]
+            }
+          },
+          {
+            "NextAction": "OutOfHoursMessage",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "False"
+              ]
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "InformTransferWithContext",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "Text": "Não foi possível conectar com um atendente agora. Tente novamente em instantes."
+      },
+      "Identifier": "FriendlyQueueError",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "DisconnectOut",
+        "Errors": [
+          {
+            "NextAction": "DisconnectOut",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "QueueId": "arn:aws:connect:<AWS_REGION>:<AWS_ACCOUNT_ID>:instance/<CONNECT_INSTANCE_ID>/queue/<FILA_N1_QUEUE_ID>"
+      },
+      "Identifier": "SetWorkingQueueN1",
+      "Type": "UpdateContactTargetQueue",
+      "Transitions": {
+        "NextAction": "CheckHoursOfOperation",
+        "Errors": [
+          {
+            "NextAction": "FriendlyQueueError",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Attributes": {
+          "gm_fila_destino": "Fila-N1-GuiaMedico"
+        },
+        "TargetContact": "Current"
+      },
+      "Identifier": "EnsureContextAttributesSaved",
+      "Type": "UpdateContactAttributes",
+      "Transitions": {
+        "NextAction": "SetWorkingQueueN1",
+        "Errors": [
+          {
+            "NextAction": "SetWorkingQueueN1",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "FlowLoggingBehavior": "Enabled"
+      },
+      "Identifier": "7edeb831-6775-41de-8e40-edb3078a647f",
+      "Type": "UpdateFlowLoggingBehavior",
+      "Transitions": {
+        "NextAction": "SetVoiceCamilaPtBr"
+      }
+    },
+    {
+      "Parameters": {
+        "TextToSpeechVoice": "Camila",
+        "TextToSpeechEngine": "Neural",
+        "TextToSpeechStyle": "None"
+      },
+      "Identifier": "SetVoiceCamilaPtBr",
+      "Type": "UpdateContactTextToSpeechVoice",
+      "Transitions": {
+        "NextAction": "b08d79fd-b359-4131-a36e-6e07b516ed8b",
+        "Errors": [
+          {
+            "NextAction": "EnsureContextAttributesSaved",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "LanguageCode": "pt-BR"
+      },
+      "Identifier": "b08d79fd-b359-4131-a36e-6e07b516ed8b",
+      "Type": "UpdateContactData",
+      "Transitions": {
+        "NextAction": "EnsureContextAttributesSaved",
+        "Errors": [
+          {
+            "NextAction": "EnsureContextAttributesSaved",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    }
+  ]
+}

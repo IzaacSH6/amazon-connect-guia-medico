@@ -1,0 +1,1158 @@
+{
+  "Version": "2019-10-30",
+  "StartAction": "42ed6899-14b6-40fb-9238-95536f9b3753",
+  "Metadata": {
+    "entryPointPosition": {
+      "x": -317.6,
+      "y": 212.8
+    },
+    "ActionMetadata": {
+      "SetVoiceCamilaPtBr": {
+        "position": {
+          "x": 140,
+          "y": 120
+        },
+        "children": [
+          "c5765b94-665d-44cf-b8f1-27e7e1f74526"
+        ],
+        "parameters": {
+          "TextToSpeechVoice": {
+            "languageCode": "pt-BR"
+          }
+        },
+        "overrideConsoleVoice": true,
+        "fragments": {
+          "SetContactData": "c5765b94-665d-44cf-b8f1-27e7e1f74526"
+        },
+        "overrideLanguageAttribute": true
+      },
+      "c5765b94-665d-44cf-b8f1-27e7e1f74526": {
+        "position": {
+          "x": 140,
+          "y": 120
+        },
+        "dynamicParams": []
+      },
+      "Amazon Q in Connect": {
+        "position": {
+          "x": 145.6,
+          "y": 872
+        },
+        "isFriendlyName": true,
+        "children": [
+          "Amazon Q in Connect-pkH54a7Ebi"
+        ],
+        "fragments": {
+          "SetContactData": "Amazon Q in Connect-pkH54a7Ebi"
+        }
+      },
+      "Amazon Q in Connect-pkH54a7Ebi": {
+        "position": {
+          "x": 145.6,
+          "y": 872
+        },
+        "isFriendlyName": true,
+        "dynamicParams": []
+      },
+      "42ed6899-14b6-40fb-9238-95536f9b3753": {
+        "position": {
+          "x": -166.4,
+          "y": 120
+        }
+      },
+      "TransferToTransbordoFlow": {
+        "position": {
+          "x": 1820,
+          "y": 460
+        },
+        "parameters": {
+          "ContactFlowId": {
+            "displayName": "GM-Transbordo-N1"
+          }
+        },
+        "ContactFlow": {
+          "text": "GM-Transbordo-N1"
+        }
+      },
+      "TransferToGenericError": {
+        "position": {
+          "x": 1820,
+          "y": 760
+        },
+        "parameters": {
+          "ContactFlowId": {
+            "displayName": "GM-Erro-Generico"
+          }
+        },
+        "ContactFlow": {
+          "text": "GM-Erro-Generico"
+        }
+      },
+      "DisconnectContact": {
+        "position": {
+          "x": 2120,
+          "y": 180
+        }
+      },
+      "ContinuarAtendimentoBot": {
+        "position": {
+          "x": 880,
+          "y": 540
+        },
+        "parameters": {
+          "LexV2Bot": {
+            "AliasArn": {
+              "displayName": "Producao",
+              "useLexBotDropdown": true,
+              "lexV2BotName": "GuiaMedicoBot"
+            }
+          },
+          "LexSessionAttributes": {
+            "gm_canal": {
+              "useDynamic": true
+            },
+            "gm_autenticado": {
+              "useDynamic": true
+            },
+            "gm_beneficiario_nome": {
+              "useDynamic": true
+            },
+            "gm_beneficiario_cidade": {
+              "useDynamic": true
+            },
+            "gm_beneficiario_estado": {
+              "useDynamic": true
+            },
+            "gm_beneficiario_uf": {
+              "useDynamic": true
+            },
+            "gm_beneficiario_regiao": {
+              "useDynamic": true
+            },
+            "gm_etapa": {
+              "useDynamic": true
+            },
+            "gm_especialidade": {
+              "useDynamic": true
+            },
+            "gm_cidade": {
+              "useDynamic": true
+            },
+            "gm_profissional_id": {
+              "useDynamic": true
+            },
+            "gm_data": {
+              "useDynamic": true
+            },
+            "gm_horario": {
+              "useDynamic": true
+            },
+            "gm_protocolo": {
+              "useDynamic": true
+            }
+          }
+        },
+        "useLexBotDropdown": true,
+        "lexV2BotName": "GuiaMedicoBot",
+        "lexV2BotAliasName": "Producao",
+        "conditionMetadata": [
+          {
+            "id": "3e777a5d-83d2-41bc-a203-ebb9c2a9d9b9",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "AtendenteHumano"
+          },
+          {
+            "id": "b1d2e3f4-5a6b-4c7d-8e9f-000000000002",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "EncerrarAtendimento"
+          },
+          {
+            "id": "9f6a1b08-3a1e-4b02-9a5f-22a11c8b0002",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "AutenticarCPF"
+          },
+          {
+            "id": "38d57568-3b00-488e-a3a0-a263d1609e50",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "FallbackIntent"
+          },
+          {
+            "id": "5326a835-d19c-4cbd-b1e5-e28124459eb4",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "ConsultarEspecialidade"
+          },
+          {
+            "id": "5d93a6d2-f6a1-49be-bc1c-d3f92083d40b",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "BuscarPorLocalidade"
+          },
+          {
+            "id": "a9b5dc84-c561-4d8a-a3b3-2aba02cb217e",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "AMAZON.QinConnectIntent"
+          },
+          {
+            "id": "3ff23540-080f-48b7-840a-dc6bb802aa01",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "AgendarConsulta"
+          }
+        ]
+      },
+      "VerificarDestinoPosBot": {
+        "position": {
+          "x": 1200,
+          "y": 320
+        },
+        "conditions": [],
+        "conditionMetadata": [
+          {
+            "id": "c1a2b3c4-1111-4aaa-9bbb-100000000001",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "transbordo_n1"
+          },
+          {
+            "id": "c1a2b3c4-2222-4aaa-9bbb-100000000002",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "encerrar"
+          },
+          {
+            "id": "c1a2b3c4-3333-4aaa-9bbb-100000000003",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "erro_tecnico"
+          }
+        ]
+      },
+      "SetContextoTransbordo": {
+        "position": {
+          "x": 1500,
+          "y": 460
+        },
+        "parameters": {
+          "Attributes": {
+            "gm_intencao": {
+              "useDynamic": true
+            },
+            "gm_motivo_transbordo": {
+              "useDynamic": true
+            },
+            "gm_beneficiario_nome": {
+              "useDynamic": true
+            },
+            "gm_beneficiario_cidade": {
+              "useDynamic": true
+            },
+            "gm_beneficiario_estado": {
+              "useDynamic": true
+            },
+            "gm_beneficiario_regiao": {
+              "useDynamic": true
+            },
+            "gm_especialidade": {
+              "useDynamic": true
+            },
+            "gm_localidade": {
+              "useDynamic": true
+            },
+            "gm_protocolo": {
+              "useDynamic": true
+            },
+            "gm_resumo": {
+              "useDynamic": true
+            },
+            "gm_ultima_intencao": {
+              "useDynamic": true
+            }
+          }
+        },
+        "dynamicParams": [
+          "gm_intencao",
+          "gm_motivo_transbordo",
+          "gm_beneficiario_nome",
+          "gm_beneficiario_cidade",
+          "gm_beneficiario_estado",
+          "gm_beneficiario_regiao",
+          "gm_especialidade",
+          "gm_localidade",
+          "gm_protocolo",
+          "gm_resumo",
+          "gm_ultima_intencao"
+        ]
+      },
+      "SaveContextAndClose": {
+        "position": {
+          "x": 1500,
+          "y": 80
+        },
+        "parameters": {
+          "Attributes": {
+            "gm_beneficiario_nome": {
+              "useDynamic": true
+            },
+            "gm_beneficiario_cidade": {
+              "useDynamic": true
+            },
+            "gm_especialidade": {
+              "useDynamic": true
+            },
+            "gm_localidade": {
+              "useDynamic": true
+            },
+            "gm_protocolo": {
+              "useDynamic": true
+            },
+            "gm_resumo": {
+              "useDynamic": true
+            }
+          }
+        },
+        "dynamicParams": [
+          "gm_beneficiario_nome",
+          "gm_beneficiario_cidade",
+          "gm_especialidade",
+          "gm_localidade",
+          "gm_protocolo",
+          "gm_resumo"
+        ]
+      },
+      "SaveContextAndCloseTimeout": {
+        "position": {
+          "x": 1500,
+          "y": 260
+        },
+        "parameters": {
+          "Attributes": {
+            "gm_beneficiario_nome": {
+              "useDynamic": true
+            },
+            "gm_beneficiario_cidade": {
+              "useDynamic": true
+            },
+            "gm_especialidade": {
+              "useDynamic": true
+            },
+            "gm_localidade": {
+              "useDynamic": true
+            },
+            "gm_protocolo": {
+              "useDynamic": true
+            },
+            "gm_resumo": {
+              "useDynamic": true
+            }
+          }
+        },
+        "dynamicParams": [
+          "gm_beneficiario_nome",
+          "gm_beneficiario_cidade",
+          "gm_especialidade",
+          "gm_localidade",
+          "gm_protocolo",
+          "gm_resumo"
+        ]
+      },
+      "WelcomePromptPrivacyNotice": {
+        "position": {
+          "x": 620,
+          "y": 120
+        }
+      },
+      "SetMotivoErroTecnico": {
+        "position": {
+          "x": 1500,
+          "y": 760
+        },
+        "dynamicParams": []
+      },
+      "ClosingThankYouMessage": {
+        "position": {
+          "x": 1820,
+          "y": 260
+        }
+      },
+      "InvokeGuiaMedicoBot": {
+        "position": {
+          "x": 880,
+          "y": 120
+        },
+        "parameters": {
+          "LexV2Bot": {
+            "AliasArn": {
+              "displayName": "Producao",
+              "useLexBotDropdown": true,
+              "lexV2BotName": "GuiaMedicoBot"
+            }
+          },
+          "LexSessionAttributes": {
+            "gm_canal": {
+              "useDynamic": true
+            }
+          }
+        },
+        "useLexBotDropdown": true,
+        "lexV2BotName": "GuiaMedicoBot",
+        "lexV2BotAliasName": "Producao",
+        "conditionMetadata": [
+          {
+            "id": "7db6f110-b56b-4698-be2c-5534f0d2e697",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "AtendenteHumano"
+          },
+          {
+            "id": "b1d2e3f4-5a6b-4c7d-8e9f-000000000001",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "EncerrarAtendimento"
+          },
+          {
+            "id": "9f6a1b08-3a1e-4b02-9a5f-22a11c8b0001",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "AutenticarCPF"
+          },
+          {
+            "id": "654de6bb-085d-4159-a3da-94e989da5b95",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "FallbackIntent"
+          },
+          {
+            "id": "8ffab089-e673-40b3-987e-328c4950c4f4",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "ConsultarEspecialidade"
+          },
+          {
+            "id": "495de94e-16b2-48a1-957d-4420b860f4ba",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "BuscarPorLocalidade"
+          },
+          {
+            "id": "7db7cb17-4654-4ab1-8f2e-8b16d25a103e",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "AMAZON.QinConnectIntent"
+          },
+          {
+            "id": "3d316ef5-631c-4f9e-8f52-bd64af91d4f0",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "AgendarConsulta"
+          }
+        ]
+      },
+      "ba1e65ac-f804-4008-9fe4-f57bf664325c": {
+        "position": {
+          "x": 136,
+          "y": 534.4
+        }
+      },
+      "22a33f9c-32e2-4655-bc91-013849cdb222": {
+        "position": {
+          "x": 140,
+          "y": 320
+        },
+        "conditions": [],
+        "conditionMetadata": [
+          {
+            "id": "d57f536f-eb35-428c-bdd8-41bf0c1e3d01",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "VOICE"
+          }
+        ]
+      },
+      "SetInitialChannelAttributes": {
+        "position": {
+          "x": 380,
+          "y": 120
+        },
+        "parameters": {
+          "Attributes": {
+            "gm_canal": {
+              "useDynamic": true
+            }
+          }
+        },
+        "dynamicParams": [
+          "gm_canal"
+        ]
+      }
+    },
+    "Annotations": [],
+    "name": "GM-Entrada-Principal",
+    "description": "Fluxo omnichannel (Chat + Voz) do Guia Médico VidaPlena com encerramento limpo e transbordo N1 apenas quando solicitado ou em emergência",
+    "type": "contactFlow",
+    "status": "PUBLISHED",
+    "hash": {}
+  },
+  "Actions": [
+    {
+      "Parameters": {
+        "TextToSpeechVoice": "Camila",
+        "TextToSpeechEngine": "Neural",
+        "TextToSpeechStyle": "None"
+      },
+      "Identifier": "SetVoiceCamilaPtBr",
+      "Type": "UpdateContactTextToSpeechVoice",
+      "Transitions": {
+        "NextAction": "c5765b94-665d-44cf-b8f1-27e7e1f74526",
+        "Errors": [
+          {
+            "NextAction": "22a33f9c-32e2-4655-bc91-013849cdb222",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "LanguageCode": "pt-BR"
+      },
+      "Identifier": "c5765b94-665d-44cf-b8f1-27e7e1f74526",
+      "Type": "UpdateContactData",
+      "Transitions": {
+        "NextAction": "22a33f9c-32e2-4655-bc91-013849cdb222",
+        "Errors": [
+          {
+            "NextAction": "22a33f9c-32e2-4655-bc91-013849cdb222",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "WisdomAssistantArn": "arn:aws:wisdom:<AWS_REGION>:<AWS_ACCOUNT_ID>:assistant/<WISDOM_ASSISTANT_ID>"
+      },
+      "Identifier": "Amazon Q in Connect",
+      "Type": "CreateWisdomSession",
+      "Transitions": {
+        "NextAction": "Amazon Q in Connect-pkH54a7Ebi",
+        "Errors": [
+          {
+            "NextAction": "SetInitialChannelAttributes",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "WisdomSessionArn": "$.Wisdom.SessionArn"
+      },
+      "Identifier": "Amazon Q in Connect-pkH54a7Ebi",
+      "Type": "UpdateContactData",
+      "Transitions": {
+        "NextAction": "SetInitialChannelAttributes",
+        "Errors": [
+          {
+            "NextAction": "SetInitialChannelAttributes",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "FlowLoggingBehavior": "Enabled"
+      },
+      "Identifier": "42ed6899-14b6-40fb-9238-95536f9b3753",
+      "Type": "UpdateFlowLoggingBehavior",
+      "Transitions": {
+        "NextAction": "SetVoiceCamilaPtBr"
+      }
+    },
+    {
+      "Parameters": {
+        "ContactFlowId": "arn:aws:connect:<AWS_REGION>:<AWS_ACCOUNT_ID>:instance/<CONNECT_INSTANCE_ID>/contact-flow/<FLOW_TRANSBORDO_N1_ID>"
+      },
+      "Identifier": "TransferToTransbordoFlow",
+      "Type": "TransferToFlow",
+      "Transitions": {
+        "NextAction": "TransferToGenericError",
+        "Errors": [
+          {
+            "NextAction": "TransferToGenericError",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "ContactFlowId": "arn:aws:connect:<AWS_REGION>:<AWS_ACCOUNT_ID>:instance/<CONNECT_INSTANCE_ID>/contact-flow/<FLOW_ERRO_GENERICO_ID>"
+      },
+      "Identifier": "TransferToGenericError",
+      "Type": "TransferToFlow",
+      "Transitions": {
+        "NextAction": "DisconnectContact",
+        "Errors": [
+          {
+            "NextAction": "DisconnectContact",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {},
+      "Identifier": "DisconnectContact",
+      "Type": "DisconnectParticipant",
+      "Transitions": {}
+    },
+    {
+      "Parameters": {
+        "Text": "Posso ajudar com mais alguma coisa?",
+        "LexV2Bot": {
+          "AliasArn": "arn:aws:lex:<AWS_REGION>:<AWS_ACCOUNT_ID>:bot-alias/<LEX_BOT_ID>/<LEX_BOT_ALIAS_ID>"
+        },
+        "LexSessionAttributes": {
+          "gm_canal": "$.Channel",
+          "gm_origem": "omnichannel_connect",
+          "gm_autenticado": "$.Lex.SessionAttributes.gm_autenticado",
+          "gm_beneficiario_nome": "$.Lex.SessionAttributes.gm_beneficiario_nome",
+          "gm_beneficiario_cidade": "$.Lex.SessionAttributes.gm_beneficiario_cidade",
+          "gm_beneficiario_estado": "$.Lex.SessionAttributes.gm_beneficiario_estado",
+          "gm_beneficiario_uf": "$.Lex.SessionAttributes.gm_beneficiario_uf",
+          "gm_beneficiario_regiao": "$.Lex.SessionAttributes.gm_beneficiario_regiao",
+          "gm_etapa": "$.Lex.SessionAttributes.gm_etapa",
+          "gm_especialidade": "$.Lex.SessionAttributes.gm_especialidade",
+          "gm_cidade": "$.Lex.SessionAttributes.gm_cidade",
+          "gm_profissional_id": "$.Lex.SessionAttributes.gm_profissional_id",
+          "gm_data": "$.Lex.SessionAttributes.gm_data",
+          "gm_horario": "$.Lex.SessionAttributes.gm_horario",
+          "gm_protocolo": "$.Lex.SessionAttributes.gm_protocolo"
+        }
+      },
+      "Identifier": "ContinuarAtendimentoBot",
+      "Type": "ConnectParticipantWithLexBot",
+      "Transitions": {
+        "NextAction": "VerificarDestinoPosBot",
+        "Conditions": [
+          {
+            "NextAction": "VerificarDestinoPosBot",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "AtendenteHumano"
+              ]
+            }
+          },
+          {
+            "NextAction": "VerificarDestinoPosBot",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "EncerrarAtendimento"
+              ]
+            }
+          },
+          {
+            "NextAction": "VerificarDestinoPosBot",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "AutenticarCPF"
+              ]
+            }
+          },
+          {
+            "NextAction": "VerificarDestinoPosBot",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "FallbackIntent"
+              ]
+            }
+          },
+          {
+            "NextAction": "VerificarDestinoPosBot",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "ConsultarEspecialidade"
+              ]
+            }
+          },
+          {
+            "NextAction": "VerificarDestinoPosBot",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "BuscarPorLocalidade"
+              ]
+            }
+          },
+          {
+            "NextAction": "ContinuarAtendimentoBot",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "AMAZON.QinConnectIntent"
+              ]
+            }
+          },
+          {
+            "NextAction": "VerificarDestinoPosBot",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "AgendarConsulta"
+              ]
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "VerificarDestinoPosBot",
+            "ErrorType": "NoMatchingCondition"
+          },
+          {
+            "NextAction": "SetMotivoErroTecnico",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "ComparisonValue": "$.Lex.SessionAttributes.gm_destino"
+      },
+      "Identifier": "VerificarDestinoPosBot",
+      "Type": "Compare",
+      "Transitions": {
+        "NextAction": "SaveContextAndCloseTimeout",
+        "Conditions": [
+          {
+            "NextAction": "SetContextoTransbordo",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "transbordo_n1"
+              ]
+            }
+          },
+          {
+            "NextAction": "SaveContextAndClose",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "encerrar"
+              ]
+            }
+          },
+          {
+            "NextAction": "SetMotivoErroTecnico",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "erro_tecnico"
+              ]
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "SaveContextAndCloseTimeout",
+            "ErrorType": "NoMatchingCondition"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Attributes": {
+          "gm_intencao": "$.Lex.IntentName",
+          "gm_motivo_transbordo": "$.Lex.SessionAttributes.gm_motivo_transbordo",
+          "gm_beneficiario_nome": "$.Lex.SessionAttributes.gm_beneficiario_nome",
+          "gm_beneficiario_cidade": "$.Lex.SessionAttributes.gm_beneficiario_cidade",
+          "gm_beneficiario_estado": "$.Lex.SessionAttributes.gm_beneficiario_estado",
+          "gm_beneficiario_regiao": "$.Lex.SessionAttributes.gm_beneficiario_regiao",
+          "gm_especialidade": "$.Lex.SessionAttributes.gm_especialidade",
+          "gm_localidade": "$.Lex.SessionAttributes.gm_cidade",
+          "gm_protocolo": "$.Lex.SessionAttributes.gm_protocolo",
+          "gm_resumo": "$.Lex.SessionAttributes.gm_resumo",
+          "gm_ultima_intencao": "$.Lex.IntentName"
+        },
+        "TargetContact": "Current"
+      },
+      "Identifier": "SetContextoTransbordo",
+      "Type": "UpdateContactAttributes",
+      "Transitions": {
+        "NextAction": "TransferToTransbordoFlow",
+        "Errors": [
+          {
+            "NextAction": "TransferToTransbordoFlow",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Attributes": {
+          "gm_beneficiario_nome": "$.Lex.SessionAttributes.gm_beneficiario_nome",
+          "gm_beneficiario_cidade": "$.Lex.SessionAttributes.gm_beneficiario_cidade",
+          "gm_especialidade": "$.Lex.SessionAttributes.gm_especialidade",
+          "gm_localidade": "$.Lex.SessionAttributes.gm_cidade",
+          "gm_protocolo": "$.Lex.SessionAttributes.gm_protocolo",
+          "gm_resumo": "$.Lex.SessionAttributes.gm_resumo"
+        },
+        "TargetContact": "Current"
+      },
+      "Identifier": "SaveContextAndClose",
+      "Type": "UpdateContactAttributes",
+      "Transitions": {
+        "NextAction": "DisconnectContact",
+        "Errors": [
+          {
+            "NextAction": "DisconnectContact",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Attributes": {
+          "gm_beneficiario_nome": "$.Lex.SessionAttributes.gm_beneficiario_nome",
+          "gm_beneficiario_cidade": "$.Lex.SessionAttributes.gm_beneficiario_cidade",
+          "gm_especialidade": "$.Lex.SessionAttributes.gm_especialidade",
+          "gm_localidade": "$.Lex.SessionAttributes.gm_cidade",
+          "gm_protocolo": "$.Lex.SessionAttributes.gm_protocolo",
+          "gm_resumo": "$.Lex.SessionAttributes.gm_resumo"
+        },
+        "TargetContact": "Current"
+      },
+      "Identifier": "SaveContextAndCloseTimeout",
+      "Type": "UpdateContactAttributes",
+      "Transitions": {
+        "NextAction": "ClosingThankYouMessage",
+        "Errors": [
+          {
+            "NextAction": "ClosingThankYouMessage",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "Text": "Olá! Bem-vindo ao Guia Médico VidaPlena. Os dados deste atendimento são simulados para fins educacionais."
+      },
+      "Identifier": "WelcomePromptPrivacyNotice",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "InvokeGuiaMedicoBot",
+        "Errors": [
+          {
+            "NextAction": "TransferToGenericError",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Attributes": {
+          "gm_motivo_transbordo": "erro_tecnico"
+        },
+        "TargetContact": "Current"
+      },
+      "Identifier": "SetMotivoErroTecnico",
+      "Type": "UpdateContactAttributes",
+      "Transitions": {
+        "NextAction": "TransferToGenericError",
+        "Errors": [
+          {
+            "NextAction": "TransferToGenericError",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "Text": "Atendimento encerrado. Quando precisar, é só chamar."
+      },
+      "Identifier": "ClosingThankYouMessage",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "DisconnectContact",
+        "Errors": [
+          {
+            "NextAction": "DisconnectContact",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Text": "Informe seu CPF para localizarmos seu cadastro.",
+        "LexV2Bot": {
+          "AliasArn": "arn:aws:lex:<AWS_REGION>:<AWS_ACCOUNT_ID>:bot-alias/<LEX_BOT_ID>/<LEX_BOT_ALIAS_ID>"
+        },
+        "LexSessionAttributes": {
+          "gm_canal": "$.Channel",
+          "gm_origem": "omnichannel_connect",
+          "gm_autenticado": "false",
+          "gm_etapa": "autenticacao_cpf"
+        }
+      },
+      "Identifier": "InvokeGuiaMedicoBot",
+      "Type": "ConnectParticipantWithLexBot",
+      "Transitions": {
+        "NextAction": "VerificarDestinoPosBot",
+        "Conditions": [
+          {
+            "NextAction": "VerificarDestinoPosBot",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "AtendenteHumano"
+              ]
+            }
+          },
+          {
+            "NextAction": "VerificarDestinoPosBot",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "EncerrarAtendimento"
+              ]
+            }
+          },
+          {
+            "NextAction": "VerificarDestinoPosBot",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "AutenticarCPF"
+              ]
+            }
+          },
+          {
+            "NextAction": "VerificarDestinoPosBot",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "FallbackIntent"
+              ]
+            }
+          },
+          {
+            "NextAction": "VerificarDestinoPosBot",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "ConsultarEspecialidade"
+              ]
+            }
+          },
+          {
+            "NextAction": "VerificarDestinoPosBot",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "BuscarPorLocalidade"
+              ]
+            }
+          },
+          {
+            "NextAction": "ContinuarAtendimentoBot",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "AMAZON.QinConnectIntent"
+              ]
+            }
+          },
+          {
+            "NextAction": "VerificarDestinoPosBot",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "AgendarConsulta"
+              ]
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "VerificarDestinoPosBot",
+            "ErrorType": "NoMatchingCondition"
+          },
+          {
+            "NextAction": "SetMotivoErroTecnico",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "VoiceBehavior": {
+          "VoiceRecordingBehavior": {
+            "RecordedParticipants": [
+              "Agent",
+              "Customer"
+            ],
+            "IVRRecordingBehavior": "Enabled"
+          },
+          "VoiceAnalyticsBehavior": {
+            "Enabled": "True",
+            "AnalyticsLanguage": "pt-BR",
+            "AnalyticsModes": [
+              "RealTime"
+            ],
+            "ConversationalAnalyticsRedactionConfiguration": {
+              "Enabled": "False"
+            },
+            "SentimentConfiguration": {
+              "Enabled": "True"
+            }
+          }
+        }
+      },
+      "Identifier": "ba1e65ac-f804-4008-9fe4-f57bf664325c",
+      "Type": "UpdateContactRecordingAndAnalyticsBehavior",
+      "Transitions": {
+        "NextAction": "Amazon Q in Connect",
+        "Errors": [
+          {
+            "NextAction": "Amazon Q in Connect",
+            "ErrorType": "NoMatchingError"
+          },
+          {
+            "NextAction": "Amazon Q in Connect",
+            "ErrorType": "ChannelMismatch"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "ComparisonValue": "$.Channel"
+      },
+      "Identifier": "22a33f9c-32e2-4655-bc91-013849cdb222",
+      "Type": "Compare",
+      "Transitions": {
+        "NextAction": "Amazon Q in Connect",
+        "Conditions": [
+          {
+            "NextAction": "ba1e65ac-f804-4008-9fe4-f57bf664325c",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "VOICE"
+              ]
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "Amazon Q in Connect",
+            "ErrorType": "NoMatchingCondition"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Attributes": {
+          "gm_origem": "omnichannel_connect",
+          "gm_fluxo": "GM-Entrada-Principal",
+          "gm_canal": "$.Channel"
+        },
+        "TargetContact": "Current"
+      },
+      "Identifier": "SetInitialChannelAttributes",
+      "Type": "UpdateContactAttributes",
+      "Transitions": {
+        "NextAction": "WelcomePromptPrivacyNotice",
+        "Errors": [
+          {
+            "NextAction": "WelcomePromptPrivacyNotice",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    }
+  ]
+}

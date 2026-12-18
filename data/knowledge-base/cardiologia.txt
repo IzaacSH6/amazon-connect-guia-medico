@@ -1,0 +1,28 @@
+# Base de Conhecimento Guia Médico - Cardiologia
+
+Este documento reúne os especialistas credenciados em Cardiologia da rede de saúde simulada.
+Informações para consulta rápida e suporte ao atendimento (Amazon Q in Connect):
+
+## Cardiologia em Carapicuíba (SP)
+- Dr. Marcelo Fagundes Fictício (CRM-SP 00028): localizado no endereço Av. Inocêncio Seráfico, 1200, Centro, cidade de Carapicuíba-SP, telefone de contato (11) 90000-0028. Horários disponíveis para agendamento: 2026-11-11 às 09:00, 11:00, 15:00; 2026-11-18 às 10:00, 14:00.
+
+## Cardiologia em Feira de Santana (BA)
+- Dr. Antonio Fagundes Fictício (CRM-BA 00012): localizado no endereço Av. Getúlio Vargas, 2100, Sala 503, Centro, cidade de Feira de Santana-BA, telefone de contato (75) 90000-0012. Horários disponíveis para agendamento: 2026-11-11 às 08:30, 10:30, 14:00; 2026-11-18 às 09:00, 15:00.
+
+## Cardiologia em Lauro de Freitas (BA)
+- Dr. Lucas Andrade Fictício (CRM-BA 00008): localizado no endereço Estrada do Coco, km 4,5, Sala 204, Vilas do Atlântico, cidade de Lauro de Freitas-BA, telefone de contato (71) 90000-0008. Horários disponíveis para agendamento: 2026-11-11 às 09:00, 10:30, 14:30; 2026-11-18 às 11:00, 15:00.
+
+## Cardiologia em Osasco (SP)
+- Dr. Fábio Meirelles Fictício (CRM-SP 00024): localizado no endereço Av. dos Autonomistas, 2500, Sala 310, Vila Yara, cidade de Osasco-SP, telefone de contato (11) 90000-0024. Horários disponíveis para agendamento: 2026-11-11 às 09:00, 10:30, 14:00; 2026-11-18 às 08:30, 11:00.
+
+## Cardiologia em Salvador (BA)
+- Dra. Mariana Rios Fictícia (CRM-BA 00001): localizado no endereço Av. Tancredo Neves, 1000, Torre Alpha, Sala 401, Caminho das Árvores, cidade de Salvador-BA, telefone de contato (71) 90000-0001. Horários disponíveis para agendamento: 2026-11-10 às 08:30, 10:00, 14:00; 2026-11-12 às 09:00, 11:30, 15:30.
+- Dr. Carlos Eduardo Fictício (CRM-BA 00002): localizado no endereço Rua Miguel Calmon, 50, Sala 802, Comércio, cidade de Salvador-BA, telefone de contato (71) 90000-0002. Horários disponíveis para agendamento: 2026-11-11 às 09:00, 10:30, 16:00; 2026-11-13 às 08:00, 11:00, 14:30.
+
+## Cardiologia em São Paulo (SP)
+- Dr. Alexandre Guimarães Fictício (CRM-SP 00016): localizado no endereço Av. Paulista, 1842, 7º andar, Bela Vista, cidade de São Paulo-SP, telefone de contato (11) 90000-0016. Horários disponíveis para agendamento: 2026-11-10 às 09:00, 10:30, 14:00, 16:00; 2026-11-12 às 08:30, 11:00, 15:00.
+- Dra. Renata Vasconcelos Fictícia (CRM-SP 00017): localizado no endereço Rua Domingos de Morais, 2187, Sala 112, Vila Mariana, cidade de São Paulo-SP, telefone de contato (11) 90000-0017. Horários disponíveis para agendamento: 2026-11-11 às 10:00, 11:30, 14:30; 2026-11-13 às 09:00, 13:30, 16:30.
+
+### Instruções para o Atendente / Bot:
+- Se o beneficiário solicitar consulta em Cardiologia para uma cidade não listada acima, oriente que a operadora oferece atendimento por telemedicina ou transborde para a fila de atendimento humano N1.
+- Lembre o beneficiário idoso de anotar o dia, horário e endereço com calma.

@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fluxo Connect Guia Médico</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@700;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-canvas: #F4F7F6;
+      --brand-primary: #0B4F5C;
+      --ink-strong: #0F2428;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body {
+      font-family: "Source Sans 3", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background-color: var(--bg-canvas);
+      color: var(--ink-strong);
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+    }
+
+    main {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 16px;
+    }
+
+    .brand-mark {
+      width: 48px;
+      height: 48px;
+      border-radius: 12px;
+      background-color: var(--brand-primary);
+      color: #FFFFFF;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    h1 {
+      font-family: "Plus Jakarta Sans", sans-serif;
+      font-weight: 800;
+      font-size: clamp(1.75rem, 3.5vw, 2.5rem);
+      line-height: 1.15;
+      letter-spacing: -0.025em;
+      color: var(--ink-strong);
+    }
+
+    #amazon-connect-chat-widget-iframe {
+      border-radius: 16px !important;
+      box-shadow: 0 20px 50px rgba(11, 79, 92, 0.22) !important;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Fluxo Connect Guia Médico</h1>
+  </main>
+
+  <!-- Amazon Connect Communication Widget (Omnichannel: Chat interativo + Web Calling / Voz) -->
+  <script type="text/javascript">
+    (function(w, d, x, id){
+      var s = d.createElement('script');
+      s.src = 'https://<SUA_INSTANCIA>.my.connect.aws/connectwidget/static/amazon-connect-chat-interface-client.js';
+      s.async = 1;
+      s.id = id;
+      d.getElementsByTagName('head')[0].appendChild(s);
+      w[x] = w[x] || function() { (w[x].ac = w[x].ac || []).push(arguments) };
+    })(window, document, 'amazon_connect', '<CONNECT_WIDGET_ID>');
+
+    amazon_connect('styles', {
+      iconType: 'CHAT_VOICE',
+      openChat: { color: '#FFFFFF', backgroundColor: '#0B4F5C' },
+      closeChat: { color: '#FFFFFF', backgroundColor: '#083D47' }
+    });
+
+    amazon_connect('customStyles', {
+      global: {
+        textColor: '#0F2428',
+        fontSize: '15px',
+        typeface: "'Source Sans 3', system-ui, -apple-system, sans-serif"
+      },
+      header: {
+        headerTextColor: '#FFFFFF',
+        headerBackgroundColor: '#0B4F5C'
+      },
+      transcript: {
+        messageFontSize: '15px',
+        messageTextColor: '#0F2428',
+        widgetBackgroundColor: '#F4F7F6',
+        agentChatBubbleColor: '#FFFFFF',
+        agentMessageTextColor: '#0F2428',
+        customerChatBubbleColor: '#0B4F5C',
+        customerMessageTextColor: '#FFFFFF'
+      },
+      footer: {
+        footerBackgroundColor: '#FFFFFF',
+        buttonBackgroundColor: '#0B4F5C',
+        buttonTextColor: '#FFFFFF',
+        buttonFontSize: '14px',
+        startCallButtonBackgroundColor: '#0E7C7B',
+        startCallButtonTextColor: '#FFFFFF',
+        startChatButtonBorderColor: '#0B4F5C'
+      }
+    });
+
+    amazon_connect('snippetId', '<CONNECT_SNIPPET_ID>');
+
+    amazon_connect('supportedMessagingContentTypes', [
+      'text/plain',
+      'text/markdown',
+      'application/vnd.amazonaws.connect.message.interactive',
+      'application/vnd.amazonaws.connect.message.interactive.response'
+    ]);
+  </script>
+</body>
+</html>
