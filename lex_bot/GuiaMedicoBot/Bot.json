@@ -1,0 +1,13 @@
+{
+  "name": "GuiaMedicoBot",
+  "version": "DRAFT",
+  "description": "Bot omnichannel (Chat + Voz) do Guia Médico VidaPlena com autenticação por CPF, NLU dinâmico, fallback inteligente e opções clicáveis",
+  "identifier": "GUIAMEDBOT",
+  "errorLogSettings": {
+    "enabled": false
+  },
+  "dataPrivacy": {
+    "childDirected": false
+  },
+  "idleSessionTTLInSeconds": 300
+}

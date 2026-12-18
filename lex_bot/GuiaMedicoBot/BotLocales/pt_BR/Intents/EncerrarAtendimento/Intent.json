@@ -1,0 +1,186 @@
+{
+  "name": "EncerrarAtendimento",
+  "identifier": "ENCRR00001",
+  "displayName": null,
+  "description": "Encerra o atendimento de forma limpa quando o beneficiário finaliza ou agradece",
+  "parentIntentSignature": null,
+  "sampleUtterances": [
+    {
+      "utterance": "encerrar"
+    },
+    {
+      "utterance": "encerrar atendimento"
+    },
+    {
+      "utterance": "encerrar o chat"
+    },
+    {
+      "utterance": "encerrar a chamada"
+    },
+    {
+      "utterance": "pode encerrar"
+    },
+    {
+      "utterance": "quero encerrar"
+    },
+    {
+      "utterance": "finalizar"
+    },
+    {
+      "utterance": "finalizar atendimento"
+    },
+    {
+      "utterance": "pode finalizar"
+    },
+    {
+      "utterance": "desligar"
+    },
+    {
+      "utterance": "pode fechar"
+    },
+    {
+      "utterance": "fechar o chat"
+    },
+    {
+      "utterance": "só isso"
+    },
+    {
+      "utterance": "era só isso"
+    },
+    {
+      "utterance": "nada mais"
+    },
+    {
+      "utterance": "não preciso de mais nada"
+    },
+    {
+      "utterance": "obrigado"
+    },
+    {
+      "utterance": "obrigada"
+    },
+    {
+      "utterance": "valeu"
+    },
+    {
+      "utterance": "tchau"
+    },
+    {
+      "utterance": "até logo"
+    },
+    {
+      "utterance": "já resolveu"
+    },
+    {
+      "utterance": "tudo certo obrigado"
+    }
+  ],
+  "intentConfirmationSetting": null,
+  "intentClosingSetting": null,
+  "initialResponseSetting": {
+    "conditional": null,
+    "codeHook": {
+      "isActive": true,
+      "invocationLabel": null,
+      "postCodeHookSpecification": {
+        "successConditional": null,
+        "successResponse": null,
+        "timeoutResponse": null,
+        "timeoutConditional": null,
+        "timeoutNextStep": {
+          "sessionAttributes": null,
+          "intent": null,
+          "dialogAction": {
+            "type": "EndConversation",
+            "slotToElicit": null,
+            "suppressNextMessage": null,
+            "intentsInScope": null
+          }
+        },
+        "successNextStep": {
+          "sessionAttributes": null,
+          "intent": null,
+          "dialogAction": {
+            "type": "FulfillIntent",
+            "slotToElicit": null,
+            "suppressNextMessage": null,
+            "intentsInScope": null
+          }
+        },
+        "failureResponse": null,
+        "failureNextStep": {
+          "sessionAttributes": null,
+          "intent": null,
+          "dialogAction": {
+            "type": "EndConversation",
+            "slotToElicit": null,
+            "suppressNextMessage": null,
+            "intentsInScope": null
+          }
+        },
+        "failureConditional": null
+      },
+      "enableCodeHookInvocation": true
+    },
+    "nextStep": {
+      "sessionAttributes": null,
+      "intent": null,
+      "dialogAction": {
+        "type": "InvokeDialogCodeHook",
+        "slotToElicit": null,
+        "suppressNextMessage": null,
+        "intentsInScope": null
+      }
+    },
+    "initialResponse": null
+  },
+  "inputContexts": null,
+  "outputContexts": null,
+  "kendraConfiguration": null,
+  "qnAIntentConfiguration": null,
+  "bedrockAgentIntentConfiguration": null,
+  "qInConnectIntentConfiguration": null,
+  "dialogCodeHook": {
+    "enabled": true
+  },
+  "fulfillmentCodeHook": {
+    "postFulfillmentStatusSpecification": {
+      "successResponse": null,
+      "timeoutResponse": null,
+      "timeoutNextStep": {
+        "sessionAttributes": null,
+        "intent": null,
+        "dialogAction": {
+          "type": "EndConversation",
+          "slotToElicit": null,
+          "suppressNextMessage": null,
+          "intentsInScope": null
+        }
+      },
+      "successNextStep": {
+        "sessionAttributes": null,
+        "intent": null,
+        "dialogAction": {
+          "type": "EndConversation",
+          "slotToElicit": null,
+          "suppressNextMessage": null,
+          "intentsInScope": null
+        }
+      },
+      "failureResponse": null,
+      "failureNextStep": {
+        "sessionAttributes": null,
+        "intent": null,
+        "dialogAction": {
+          "type": "EndConversation",
+          "slotToElicit": null,
+          "suppressNextMessage": null,
+          "intentsInScope": null
+        }
+      }
+    },
+    "fulfillmentUpdatesSpecification": null,
+    "enabled": true
+  },
+  "slotPriorities": []
+}

@@ -1,0 +1,350 @@
+{
+  "name": "Especialidade",
+  "identifier": "BS9RUWLSWB",
+  "description": "Especialidades médicas, termos populares e sintomas falados por beneficiários.",
+  "slotTypeValues": [
+    {
+      "sampleValue": {
+        "value": "cardiologia"
+      },
+      "synonyms": [
+        {
+          "value": "cardiologista"
+        },
+        {
+          "value": "médico do coração"
+        },
+        {
+          "value": "medico do coracao"
+        },
+        {
+          "value": "coração"
+        },
+        {
+          "value": "coracao"
+        },
+        {
+          "value": "doutor do coração"
+        },
+        {
+          "value": "pressão alta"
+        },
+        {
+          "value": "hipertensão"
+        },
+        {
+          "value": "palpitação"
+        },
+        {
+          "value": "arritmia"
+        },
+        {
+          "value": "coração acelerado"
+        },
+        {
+          "value": "cardio"
+        }
+      ]
+    },
+    {
+      "sampleValue": {
+        "value": "ortopedia"
+      },
+      "synonyms": [
+        {
+          "value": "ortopedista"
+        },
+        {
+          "value": "médico de osso"
+        },
+        {
+          "value": "medico de osso"
+        },
+        {
+          "value": "médico de ossos"
+        },
+        {
+          "value": "medico de ossos"
+        },
+        {
+          "value": "ossos"
+        },
+        {
+          "value": "osso"
+        },
+        {
+          "value": "dor no músculo"
+        },
+        {
+          "value": "dor no musculo"
+        },
+        {
+          "value": "dor muscular"
+        },
+        {
+          "value": "músculo"
+        },
+        {
+          "value": "musculo"
+        },
+        {
+          "value": "joelho"
+        },
+        {
+          "value": "dor no joelho"
+        },
+        {
+          "value": "coluna"
+        },
+        {
+          "value": "dor nas costas"
+        },
+        {
+          "value": "lombar"
+        },
+        {
+          "value": "ombro"
+        },
+        {
+          "value": "tornozelo"
+        },
+        {
+          "value": "tendinite"
+        },
+        {
+          "value": "fratura"
+        },
+        {
+          "value": "traumatologista"
+        },
+        {
+          "value": "orto"
+        }
+      ]
+    },
+    {
+      "sampleValue": {
+        "value": "dermatologia"
+      },
+      "synonyms": [
+        {
+          "value": "dermatologista"
+        },
+        {
+          "value": "médico de pele"
+        },
+        {
+          "value": "medico de pele"
+        },
+        {
+          "value": "pele"
+        },
+        {
+          "value": "mancha na pele"
+        },
+        {
+          "value": "alergia na pele"
+        },
+        {
+          "value": "coceira"
+        },
+        {
+          "value": "acne"
+        },
+        {
+          "value": "espinha"
+        },
+        {
+          "value": "micose"
+        },
+        {
+          "value": "queda de cabelo"
+        },
+        {
+          "value": "dermato"
+        }
+      ]
+    },
+    {
+      "sampleValue": {
+        "value": "pediatria"
+      },
+      "synonyms": [
+        {
+          "value": "pediatra"
+        },
+        {
+          "value": "médico de criança"
+        },
+        {
+          "value": "medico de crianca"
+        },
+        {
+          "value": "criança"
+        },
+        {
+          "value": "crianca"
+        },
+        {
+          "value": "bebê"
+        },
+        {
+          "value": "bebe"
+        },
+        {
+          "value": "infantil"
+        },
+        {
+          "value": "meu filho"
+        },
+        {
+          "value": "minha filha"
+        },
+        {
+          "value": "neto"
+        }
+      ]
+    },
+    {
+      "sampleValue": {
+        "value": "ginecologia"
+      },
+      "synonyms": [
+        {
+          "value": "ginecologista"
+        },
+        {
+          "value": "saúde da mulher"
+        },
+        {
+          "value": "saude da mulher"
+        },
+        {
+          "value": "médico da mulher"
+        },
+        {
+          "value": "gineco"
+        },
+        {
+          "value": "preventivo"
+        },
+        {
+          "value": "pré-natal"
+        }
+      ]
+    },
+    {
+      "sampleValue": {
+        "value": "oftalmologia"
+      },
+      "synonyms": [
+        {
+          "value": "oftalmologista"
+        },
+        {
+          "value": "médico de vista"
+        },
+        {
+          "value": "medico de vista"
+        },
+        {
+          "value": "médico dos olhos"
+        },
+        {
+          "value": "vista"
+        },
+        {
+          "value": "olhos"
+        },
+        {
+          "value": "visão embaçada"
+        },
+        {
+          "value": "oculista"
+        },
+        {
+          "value": "óculos"
+        },
+        {
+          "value": "catarata"
+        },
+        {
+          "value": "conjuntivite"
+        },
+        {
+          "value": "oftalmo"
+        }
+      ]
+    },
+    {
+      "sampleValue": {
+        "value": "clinica geral"
+      },
+      "synonyms": [
+        {
+          "value": "clínica geral"
+        },
+        {
+          "value": "clínico geral"
+        },
+        {
+          "value": "clinico geral"
+        },
+        {
+          "value": "clínica médica"
+        },
+        {
+          "value": "clinica medica"
+        },
+        {
+          "value": "clínico"
+        },
+        {
+          "value": "clinico"
+        },
+        {
+          "value": "médico geral"
+        },
+        {
+          "value": "medico geral"
+        },
+        {
+          "value": "médico de clínica geral"
+        },
+        {
+          "value": "check-up"
+        },
+        {
+          "value": "checkup"
+        },
+        {
+          "value": "consulta de rotina"
+        },
+        {
+          "value": "febre"
+        },
+        {
+          "value": "gripe"
+        },
+        {
+          "value": "dor de cabeça"
+        },
+        {
+          "value": "dor de garganta"
+        },
+        {
+          "value": "mal-estar"
+        },
+        {
+          "value": "tontura"
+        }
+      ]
+    }
+  ],
+  "parentSlotTypeSignature": null,
+  "valueSelectionSetting": {
+    "resolutionStrategy": "TOP_RESOLUTION",
+    "advancedRecognitionSetting": null,
+    "regexFilter": null
+  }
+}

@@ -1,0 +1,177 @@
+{
+  "name": "AgendarConsulta",
+  "identifier": "S38ZLEAGHM",
+  "displayName": null,
+  "description": "Escolhe profissional, data e horário, pede confirmação explícita e agenda (mock)",
+  "parentIntentSignature": null,
+  "sampleUtterances": [
+    {
+      "utterance": "quero agendar consulta"
+    },
+    {
+      "utterance": "quero marcar uma consulta"
+    },
+    {
+      "utterance": "quero marcar consulta de {especialidade} em {cidade}"
+    },
+    {
+      "utterance": "agendar com {profissional_id} no dia {data} às {horario}"
+    },
+    {
+      "utterance": "marcar consulta para {data} às {horario}"
+    },
+    {
+      "utterance": "quero agendar {especialidade} em {cidade} para {data}"
+    },
+    {
+      "utterance": "pode marcar com {profissional_id} às {horario}"
+    },
+    {
+      "utterance": "confirmar agendamento"
+    },
+    {
+      "utterance": "agendar outra consulta"
+    },
+    {
+      "utterance": "mudar horário"
+    },
+    {
+      "utterance": "mudar médico"
+    },
+    {
+      "utterance": "outra data"
+    },
+    {
+      "utterance": "nenhuma dessas datas serve"
+    }
+  ],
+  "intentConfirmationSetting": null,
+  "intentClosingSetting": null,
+  "initialResponseSetting": {
+    "conditional": null,
+    "codeHook": {
+      "isActive": true,
+      "invocationLabel": null,
+      "postCodeHookSpecification": {
+        "successConditional": null,
+        "successResponse": null,
+        "timeoutResponse": null,
+        "timeoutConditional": null,
+        "timeoutNextStep": {
+          "sessionAttributes": null,
+          "intent": null,
+          "dialogAction": {
+            "type": "EndConversation",
+            "slotToElicit": null,
+            "suppressNextMessage": null,
+            "intentsInScope": null
+          }
+        },
+        "successNextStep": {
+          "sessionAttributes": null,
+          "intent": null,
+          "dialogAction": {
+            "type": "ElicitSlot",
+            "slotToElicit": "especialidade",
+            "suppressNextMessage": null,
+            "intentsInScope": null
+          }
+        },
+        "failureResponse": null,
+        "failureNextStep": {
+          "sessionAttributes": null,
+          "intent": null,
+          "dialogAction": {
+            "type": "EndConversation",
+            "slotToElicit": null,
+            "suppressNextMessage": null,
+            "intentsInScope": null
+          }
+        },
+        "failureConditional": null
+      },
+      "enableCodeHookInvocation": true
+    },
+    "nextStep": {
+      "sessionAttributes": null,
+      "intent": null,
+      "dialogAction": {
+        "type": "InvokeDialogCodeHook",
+        "slotToElicit": null,
+        "suppressNextMessage": null,
+        "intentsInScope": null
+      }
+    },
+    "initialResponse": null
+  },
+  "inputContexts": null,
+  "outputContexts": null,
+  "kendraConfiguration": null,
+  "qnAIntentConfiguration": null,
+  "bedrockAgentIntentConfiguration": null,
+  "qInConnectIntentConfiguration": null,
+  "dialogCodeHook": {
+    "enabled": true
+  },
+  "fulfillmentCodeHook": {
+    "postFulfillmentStatusSpecification": {
+      "successResponse": null,
+      "timeoutResponse": null,
+      "timeoutNextStep": {
+        "sessionAttributes": null,
+        "intent": null,
+        "dialogAction": {
+          "type": "EndConversation",
+          "slotToElicit": null,
+          "suppressNextMessage": null,
+          "intentsInScope": null
+        }
+      },
+      "successNextStep": {
+        "sessionAttributes": null,
+        "intent": null,
+        "dialogAction": {
+          "type": "EndConversation",
+          "slotToElicit": null,
+          "suppressNextMessage": null,
+          "intentsInScope": null
+        }
+      },
+      "failureResponse": null,
+      "failureNextStep": {
+        "sessionAttributes": null,
+        "intent": null,
+        "dialogAction": {
+          "type": "EndConversation",
+          "slotToElicit": null,
+          "suppressNextMessage": null,
+          "intentsInScope": null
+        }
+      }
+    },
+    "fulfillmentUpdatesSpecification": null,
+    "enabled": true
+  },
+  "slotPriorities": [
+    {
+      "priority": 2,
+      "slotName": "cidade"
+    },
+    {
+      "priority": 4,
+      "slotName": "data"
+    },
+    {
+      "priority": 3,
+      "slotName": "profissional_id"
+    },
+    {
+      "priority": 5,
+      "slotName": "horario"
+    },
+    {
+      "priority": 1,
+      "slotName": "especialidade"
+    }
+  ]
+}

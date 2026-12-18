@@ -1,0 +1,171 @@
+{
+  "name": "BuscarPorLocalidade",
+  "identifier": "GESW9PE9YZ",
+  "displayName": null,
+  "description": "Lista até 3 profissionais da especialidade na cidade informada",
+  "parentIntentSignature": null,
+  "sampleUtterances": [
+    {
+      "utterance": "{especialidade} em {cidade}"
+    },
+    {
+      "utterance": "tem {especialidade} em {cidade}"
+    },
+    {
+      "utterance": "procuro {especialidade} perto de {cidade}"
+    },
+    {
+      "utterance": "quero um médico de {especialidade} na cidade de {cidade}"
+    },
+    {
+      "utterance": "onde tem {especialidade} em {cidade}"
+    },
+    {
+      "utterance": "quais médicos de {especialidade} atendem em {cidade}"
+    },
+    {
+      "utterance": "preciso de {especialidade} em {cidade}"
+    },
+    {
+      "utterance": "buscar médicos em {cidade}"
+    },
+    {
+      "utterance": "quero um médico em {cidade}"
+    },
+    {
+      "utterance": "estou em {cidade}"
+    },
+    {
+      "utterance": "na cidade de {cidade}"
+    },
+    {
+      "utterance": "em {cidade}"
+    },
+    {
+      "utterance": "buscar em outra cidade"
+    },
+    {
+      "utterance": "trocar cidade"
+    },
+    {
+      "utterance": "na minha cidade"
+    }
+  ],
+  "intentConfirmationSetting": null,
+  "intentClosingSetting": null,
+  "initialResponseSetting": {
+    "conditional": null,
+    "codeHook": {
+      "isActive": true,
+      "invocationLabel": null,
+      "postCodeHookSpecification": {
+        "successConditional": null,
+        "successResponse": null,
+        "timeoutResponse": null,
+        "timeoutConditional": null,
+        "timeoutNextStep": {
+          "sessionAttributes": null,
+          "intent": null,
+          "dialogAction": {
+            "type": "EndConversation",
+            "slotToElicit": null,
+            "suppressNextMessage": null,
+            "intentsInScope": null
+          }
+        },
+        "successNextStep": {
+          "sessionAttributes": null,
+          "intent": null,
+          "dialogAction": {
+            "type": "ElicitSlot",
+            "slotToElicit": "especialidade",
+            "suppressNextMessage": null,
+            "intentsInScope": null
+          }
+        },
+        "failureResponse": null,
+        "failureNextStep": {
+          "sessionAttributes": null,
+          "intent": null,
+          "dialogAction": {
+            "type": "EndConversation",
+            "slotToElicit": null,
+            "suppressNextMessage": null,
+            "intentsInScope": null
+          }
+        },
+        "failureConditional": null
+      },
+      "enableCodeHookInvocation": true
+    },
+    "nextStep": {
+      "sessionAttributes": null,
+      "intent": null,
+      "dialogAction": {
+        "type": "InvokeDialogCodeHook",
+        "slotToElicit": null,
+        "suppressNextMessage": null,
+        "intentsInScope": null
+      }
+    },
+    "initialResponse": null
+  },
+  "inputContexts": null,
+  "outputContexts": null,
+  "kendraConfiguration": null,
+  "qnAIntentConfiguration": null,
+  "bedrockAgentIntentConfiguration": null,
+  "qInConnectIntentConfiguration": null,
+  "dialogCodeHook": {
+    "enabled": true
+  },
+  "fulfillmentCodeHook": {
+    "postFulfillmentStatusSpecification": {
+      "successResponse": null,
+      "timeoutResponse": null,
+      "timeoutNextStep": {
+        "sessionAttributes": null,
+        "intent": null,
+        "dialogAction": {
+          "type": "EndConversation",
+          "slotToElicit": null,
+          "suppressNextMessage": null,
+          "intentsInScope": null
+        }
+      },
+      "successNextStep": {
+        "sessionAttributes": null,
+        "intent": null,
+        "dialogAction": {
+          "type": "EndConversation",
+          "slotToElicit": null,
+          "suppressNextMessage": null,
+          "intentsInScope": null
+        }
+      },
+      "failureResponse": null,
+      "failureNextStep": {
+        "sessionAttributes": null,
+        "intent": null,
+        "dialogAction": {
+          "type": "EndConversation",
+          "slotToElicit": null,
+          "suppressNextMessage": null,
+          "intentsInScope": null
+        }
+      }
+    },
+    "fulfillmentUpdatesSpecification": null,
+    "enabled": true
+  },
+  "slotPriorities": [
+    {
+      "priority": 2,
+      "slotName": "cidade"
+    },
+    {
+      "priority": 1,
+      "slotName": "especialidade"
+    }
+  ]
+}

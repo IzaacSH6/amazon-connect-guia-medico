@@ -1,0 +1,263 @@
+{
+  "name": "Cidade",
+  "identifier": "XONGBXKZKS",
+  "description": "Cidades, bairros, estados e regiões atendidas pelo Guia Médico VidaPlena.",
+  "slotTypeValues": [
+    {
+      "sampleValue": {
+        "value": "São Paulo"
+      },
+      "synonyms": [
+        {
+          "value": "sao paulo"
+        },
+        {
+          "value": "são paulo"
+        },
+        {
+          "value": "sp"
+        },
+        {
+          "value": "sp capital"
+        },
+        {
+          "value": "sampa"
+        },
+        {
+          "value": "sao paulo capital"
+        },
+        {
+          "value": "paulista"
+        },
+        {
+          "value": "bela vista"
+        },
+        {
+          "value": "moema"
+        },
+        {
+          "value": "pinheiros"
+        },
+        {
+          "value": "tatuapé"
+        },
+        {
+          "value": "tatuape"
+        },
+        {
+          "value": "sudeste"
+        },
+        {
+          "value": "região sudeste"
+        }
+      ]
+    },
+    {
+      "sampleValue": {
+        "value": "Osasco"
+      },
+      "synonyms": [
+        {
+          "value": "osasco"
+        },
+        {
+          "value": "osasco sp"
+        },
+        {
+          "value": "centro de osasco"
+        }
+      ]
+    },
+    {
+      "sampleValue": {
+        "value": "Carapicuíba"
+      },
+      "synonyms": [
+        {
+          "value": "carapicuiba"
+        },
+        {
+          "value": "carapicuíba"
+        },
+        {
+          "value": "carapicuiba sp"
+        }
+      ]
+    },
+    {
+      "sampleValue": {
+        "value": "Campinas"
+      },
+      "synonyms": [
+        {
+          "value": "campinas"
+        },
+        {
+          "value": "campinas sp"
+        },
+        {
+          "value": "cambuí"
+        },
+        {
+          "value": "cambui"
+        }
+      ]
+    },
+    {
+      "sampleValue": {
+        "value": "Salvador"
+      },
+      "synonyms": [
+        {
+          "value": "salvador"
+        },
+        {
+          "value": "capital da bahia"
+        },
+        {
+          "value": "ssa"
+        },
+        {
+          "value": "salvador bahia"
+        },
+        {
+          "value": "salvador ba"
+        },
+        {
+          "value": "bahia"
+        },
+        {
+          "value": "ba"
+        },
+        {
+          "value": "nordeste"
+        },
+        {
+          "value": "região nordeste"
+        }
+      ]
+    },
+    {
+      "sampleValue": {
+        "value": "Lauro de Freitas"
+      },
+      "synonyms": [
+        {
+          "value": "lauro de freitas"
+        },
+        {
+          "value": "lauro"
+        },
+        {
+          "value": "vilas do atlantico"
+        },
+        {
+          "value": "vilas do atlântico"
+        },
+        {
+          "value": "lauro de freitas ba"
+        }
+      ]
+    },
+    {
+      "sampleValue": {
+        "value": "Feira de Santana"
+      },
+      "synonyms": [
+        {
+          "value": "feira de santana"
+        },
+        {
+          "value": "feira"
+        },
+        {
+          "value": "feira ba"
+        },
+        {
+          "value": "feira de santana bahia"
+        }
+      ]
+    },
+    {
+      "sampleValue": {
+        "value": "Rio de Janeiro"
+      },
+      "synonyms": [
+        {
+          "value": "rio de janeiro"
+        },
+        {
+          "value": "rio"
+        },
+        {
+          "value": "rj"
+        },
+        {
+          "value": "copacabana"
+        },
+        {
+          "value": "barra da tijuca"
+        }
+      ]
+    },
+    {
+      "sampleValue": {
+        "value": "Belo Horizonte"
+      },
+      "synonyms": [
+        {
+          "value": "belo horizonte"
+        },
+        {
+          "value": "bh"
+        },
+        {
+          "value": "minas gerais"
+        },
+        {
+          "value": "mg"
+        },
+        {
+          "value": "savassi"
+        },
+        {
+          "value": "funcionários"
+        }
+      ]
+    },
+    {
+      "sampleValue": {
+        "value": "Curitiba"
+      },
+      "synonyms": [
+        {
+          "value": "curitiba"
+        },
+        {
+          "value": "paraná"
+        },
+        {
+          "value": "parana"
+        },
+        {
+          "value": "pr"
+        },
+        {
+          "value": "sul"
+        },
+        {
+          "value": "batel"
+        },
+        {
+          "value": "água verde"
+        }
+      ]
+    }
+  ],
+  "parentSlotTypeSignature": null,
+  "valueSelectionSetting": {
+    "resolutionStrategy": "TOP_RESOLUTION",
+    "advancedRecognitionSetting": null,
+    "regexFilter": null
+  }
+}
